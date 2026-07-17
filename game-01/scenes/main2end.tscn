@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://2vhosqi7j6fw"]
+
+[ext_resource type="Script" uid="uid://d2u6ubk6c7gy" path="res://scripts/gd-sander-2end.gd" id="1_t40an"]
+
+[node name="Hw" type="Node2D" unique_id=421225505]
+script = ExtResource("1_t40an")

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://idphv1of03mg"]
+
+[ext_resource type="Script" uid="uid://gj1f3misgvlr" path="res://scripts/init/отец.gd" id="1_3srdp"]
+[ext_resource type="Script" uid="uid://dp7tljlvc33ri" path="res://scripts/init/сын-иаков.gd" id="2_m0ggv"]
+[ext_resource type="Script" uid="uid://36y3fujvuyqx" path="res://scripts/init/сын-исав.gd" id="3_m0ggv"]
+[ext_resource type="Script" uid="uid://re0f2xdix4qc" path="res://scripts/init/внук-моисей.gd" id="3_ruiwq"]
+
+[node name="Отец" type="Node2D" unique_id=501065319]
+script = ExtResource("1_3srdp")
+
+[node name="СынИаков" type="Node2D" parent="." unique_id=100874713]
+script = ExtResource("2_m0ggv")
+
+[node name="ВнукМоисей" type="Node2D" parent="СынИаков" unique_id=1307691249]
+script = ExtResource("3_ruiwq")
+
+[node name="СанИсав" type="Node2D" parent="." unique_id=1899066933]
+script = ExtResource("3_m0ggv")

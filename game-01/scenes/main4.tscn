@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cnknkjbvalvvi"]
+
+[ext_resource type="Script" uid="uid://d2x6l3ka6xo5l" path="res://scripts/gd-sander-4.gd" id="1_vc7vt"]
+
+[node name="Main4" type="Node2D" unique_id=773277951]
+script = ExtResource("1_vc7vt")
