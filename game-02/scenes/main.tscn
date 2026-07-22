@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://kly53p81annb"]
+
+[ext_resource type="Script" uid="uid://c21h4atnl2hvt" path="res://scripts/player_sprite_2d.gd" id="1_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://dubr4njhde4bi" path="res://sprites/17490436946312.jpg" id="1_sugp2"]
+[ext_resource type="Texture2D" uid="uid://cr0br8mtcgaxb" path="res://sprites/player01.png" id="2_sugp2"]
+
+[node name="Main" type="Node2D" unique_id=904540414]
+
+[node name="Arena" type="Node2D" parent="." unique_id=1408531380]
+
+[node name="BoulderPolygon2D2" type="Polygon2D" parent="Arena" unique_id=5311306]
+position = Vector2(568, 401)
+scale = Vector2(0.9862559, 0.20392533)
+texture = ExtResource("1_sugp2")
+polygon = PackedVector2Array(342.9097, 279.88135, 398.30826, 207.50046, 481.05536, 346.99573, 411.489, 864.8008, 314.85983, 425.53387)
+uv = PackedVector2Array(300.58624, 297.3042, 450.34262, 184.79732, 783.8582, 573.3598, 553.30286, 1034.4712, 233.70493, 794.7028)
+
+[node name="BoulderPolygon2D" type="Polygon2D" parent="Arena" unique_id=407987505]
+position = Vector2(-208.00002, -48)
+scale = Vector2(0.8303477, 0.41046408)
+texture = ExtResource("1_sugp2")
+polygon = PackedVector2Array(342.9097, 279.88135, 398.30826, 207.50046, 481.05536, 346.99573, 397.60696, 524.0635, 314.85983, 425.53387)
+uv = PackedVector2Array(300.58624, 297.3042, 450.34262, 184.79732, 783.8582, 573.3598, 553.30286, 1034.4712, 233.70493, 794.7028)
+
+[node name="Polygon2D" type="Polygon2D" parent="Arena" unique_id=1139554807]
+texture = ExtResource("1_sugp2")
+texture_offset = Vector2(500, 500)
+texture_scale = Vector2(0.34, 0.34)
+invert_enabled = true
+invert_border = 557.5
+polygon = PackedVector2Array(0, 660, 0, 0, 241.32446, 0, 1146, 0, 1146, 660)
+uv = PackedVector2Array(0, 660, 0, 0, 241.32446, 0, 1146, 0, 1146, 660)
+
+[node name="Player" type="Node2D" parent="." unique_id=1452579905]
+position = Vector2(655, 376)
+script = ExtResource("1_0wfyh")
+MAX_HEALTH = 11
+
+[node name="PlayerSprite2D" type="Sprite2D" parent="Player" unique_id=398027318]
+position = Vector2(-75.99999, 4.9999995)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_sugp2")
+
+[node name="HealthLabel" type="Label" parent="Player" unique_id=1892791049]
+offset_left = -156.0
+offset_top = -165.0
+offset_right = 23.910004
+offset_bottom = -77.0
+theme_override_colors/font_color = Color(1, 0.7176471, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "10/10"
+metadata/_edit_use_anchors_ = true
